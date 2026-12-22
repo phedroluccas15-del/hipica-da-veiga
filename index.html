@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hípica Da Veiga · Hipismo em Três Pontas - MG</title>
+<meta name="description" content="Há 26 anos formando cavaleiros. Escola de equitação para crianças e adultos, hospedagem e treinamento de cavalos em Três Pontas - MG.">
+<meta property="og:title" content="Hípica Da Veiga · Há 26 anos formando cavaleiros">
+<meta property="og:description" content="Escola de equitação, hospedagem e treinamento de cavalos em Três Pontas - MG.">
+<meta property="og:image" content="img/aerea.webp">
+<meta name="theme-color" content="#1f3324">
+<link rel="icon" href="img/logo-vinho.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+
+<header class="topo">
+  <a href="#" class="marca"><img src="img/logo-creme.png" alt="Hípica Da Veiga"></a>
+  <nav>
+    <a href="#programas">Aulas</a>
+    <a href="#hospedagem">Hospedagem</a>
+    <a href="#estrutura">Estrutura</a>
+    <a href="#conquistas">Conquistas</a>
+    <a href="#contato">Contato</a>
+  </nav>
+  <a href="matriculas/" class="btn btn-ouro pequeno">Matrículas 2027</a>
+</header>
+
+<!-- ===== INTRO ===== -->
+<section id="intro" class="intro">
+  <video id="vIntro" muted playsinline preload="auto" poster="video/intro-fim.webp"></video>
+  <div class="intro-vinheta"></div>
+  <div class="intro-logo"><img src="img/logo-creme.png" alt="Hípica Da Veiga"></div>
+  <div class="intro-txt">
+    <span class="selo l1">Três Pontas · Minas Gerais</span>
+    <h1><span class="l2">Há 26 anos</span><em class="l3">formando cavaleiros.</em></h1>
+    <p class="l4">Hipismo para adultos e crianças. Escola de equitação, hospedagem e treinamento de cavalos.</p>
+    <div class="intro-btns l5">
+      <a class="btn btn-ouro" href="matriculas/">Matrículas 2027</a>
+      <a class="btn btn-linha" href="#cenas">Conheça a hípica</a>
+    </div>
+  </div>
+  <button class="intro-pular" id="pular" type="button">pular intro</button>
+  <a class="intro-desce" href="#cenas" aria-label="Descer"><span></span></a>
+</section>
+
+<!-- ===== CENAS (vídeos que tocam sozinhos) ===== -->
+<div id="cenas">
+  <section class="cena">
+    <video data-src="video/escola.mp4" poster="video/escola.webp" muted loop playsinline preload="none"></video>
+    <div class="cena-txt">
+      <span class="num">01</span>
+      <h2>Escola de<br><em>Equitação</em></h2>
+      <p>De crianças a partir de 4 anos até a melhor idade. Não precisa ter experiência, só vontade de começar: o resto a gente ensina, com segurança e no seu ritmo.</p>
+    </div>
+  </section>
+  <section class="cena direita">
+    <video data-src="video/adestr.mp4" poster="video/adestr.webp" muted loop playsinline preload="none"></video>
+    <div class="cena-txt">
+      <span class="num">02</span>
+      <h2><em>Adestramento,</em><br>a base de tudo</h2>
+      <p>É por ele que trabalhamos os fundamentos: comunicação entre cavalo e cavaleiro, postura, equilíbrio e uma parceria construída com técnica e respeito.</p>
+    </div>
+  </section>
+  <section class="cena">
+    <video data-src="video/salto.mp4" poster="video/salto.webp" muted loop playsinline preload="none"></video>
+    <div class="cena-txt">
+      <span class="num">03</span>
+      <h2>Já pensou em <em>voar</em><br>junto com o seu cavalo?</h2>
+      <p>No salto, cavalo e cavaleiro precisam de confiança total um no outro para superar cada obstáculo com técnica, coragem e muita adrenalina.</p>
+    </div>
+  </section>
+  <section class="cena direita">
+    <video data-src="video/cross.mp4" poster="video/cross.webp" muted loop playsinline preload="none"></video>
+    <div class="cena-txt">
+      <span class="num">04</span>
+      <h2>Hipismo Completo<br><em>&amp; Cross Country</em></h2>
+      <p>Adestramento, salto e cross: aqui o aluno conhece todas as disciplinas e pratica a que mais combina com ele.</p>
+    </div>
+  </section>
+  <section class="cena">
+    <video data-src="video/baia.mp4" poster="video/baia.webp" muted loop playsinline preload="none"></video>
+    <div class="cena-txt">
+      <span class="num">05</span>
+      <h2>Hospedagem<br><em>&amp; treinamento</em></h2>
+      <p>Seu cavalo bem cuidado, treinado e acompanhado todos os dias, mesmo quando você não está aqui.</p>
+      <a class="btn btn-ouro" href="#caminho">Encontre seu programa</a>
+    </div>
+  </section>
+</div>
+
+<!-- ===== RITMO ===== -->
+<section id="ritmo" class="sec escura">
+  <div class="ritmo-grid">
+    <div>
+      <span class="selo">Toque e sinta o ritmo</span>
+      <h2>Andar a cavalo também<br><em>é exercício.</em></h2>
+      <p class="lead">Escolha o andamento e veja quanto uma aula pode queimar. Diversos músculos são ativados e o corpo trabalha o tempo todo.</p>
+      <div class="andamentos" id="andamentos">
+        <button data-a="passo">Passo</button>
+        <button data-a="trote">Trote</button>
+        <button data-a="galope" class="ativo">Galope</button>
+        <button data-a="salto">Salto</button>
+      </div>
+      <div class="kcal"><b id="kcal">500 a 600</b><span>kcal / hora</span></div>
+      <small class="nota">Valores médios para um adulto de ~70 kg.</small>
+    </div>
+    <div class="ritmo-palco"><video id="vRitmo" src="video/galope.mp4" poster="video/galope.webp" muted loop playsinline preload="metadata"></video><small class="dica" id="dicaRitmo">Galope</small></div>
+  </div>
+</section>
+
+<!-- ===== PROGRAMAS ===== -->
+<section id="programas" class="sec">
+  <div class="cab">
+    <span class="selo">Escola de equitação</span>
+    <h2>Uma turma para cada <em>fase da vida</em></h2>
+    <p>Aulas do iniciante ao avançado, com professores experientes, cavalos super mansos e treinados, e muita segurança.</p>
+  </div>
+  <div class="cards">
+    <article class="card foto" style="background-image:url(img/crianca.webp)">
+      <div><span class="tag">Crianças</span><h3>Escolinha</h3>
+      <p>Adestramento e salto até o 3º estágio, introdução ao Hipismo Completo no 4º, e exercícios de cross country adequados a cada estágio.</p></div>
+    </article>
+    <article class="card foto" style="background-image:url(img/amazona.webp)">
+      <div><span class="tag">Adolescentes</span><h3>Turma das quintas</h3>
+      <p>Turma especial toda quinta-feira às 17h. Aprender hipismo, fazer amizades e ganhar confiança. Vagas super limitadas.</p></div>
+    </article>
+    <article class="card foto" style="background-image:url(img/menina.webp)">
+      <div><span class="tag">Adultos</span><h3>Horários flexíveis</h3>
+      <p>Para realizar o sonho de montar, desacelerar da rotina ou competir. Nunca foi sobre idade: é sobre se permitir começar.</p></div>
+    </article>
+    <article class="card foto" style="background-image:url(img/pet.webp)">
+      <div><span class="tag">Já monta?</span><h3>PET &amp; Clínicas</h3>
+      <p>Programa de Treinamento Especial e clínicas de hipismo para refinamento. A equipe também leva a clínica até a sua região.</p></div>
+    </article>
+  </div>
+  <div class="faixa-chuva">
+    <b>Faça chuva ou faça sol.</b> Nosso picadeiro coberto mantém aulas, treinos e até concursos em qualquer época do ano.
+  </div>
+</section>
+
+<!-- ===== QUIZ ===== -->
+<section id="caminho" class="sec creme2">
+  <div class="quiz">
+    <div class="quiz-lado">
+      <span class="selo">30 segundos</span>
+      <h2>Qual é o seu<br><em>próximo passo?</em></h2>
+      <p>Responda duas perguntas e a gente te mostra o programa certo. A conversa já vai pronta para o nosso WhatsApp.</p>
+      <img src="img/logo-vinho.png" alt="" class="quiz-logo">
+    </div>
+    <div class="quiz-caixa" id="quiz"></div>
+  </div>
+</section>
+
+<!-- ===== HOSPEDAGEM ===== -->
+<section id="hospedagem" class="sec escura">
+  <div class="hosp">
+    <div class="hosp-txt">
+      <span class="selo">Estabulagem &amp; treinamento</span>
+      <h2>Seu cavalo bem cuidado,<br><em>treinado e acompanhado.</em></h2>
+      <p>Recebemos seu cavalo para hospedagem com estrutura completa, cuidados diários e treinamento personalizado, de acordo com o nível e as necessidades de cada animal.</p>
+      <p>E o melhor: mesmo quando você não está aqui, o treinamento continua com a nossa equipe, garantindo acompanhamento e evolução constantes.</p>
+      <ul class="lista">
+        <li>Formação de cavalos jovens, da iniciação ao Hipismo Completo</li>
+        <li>Preparação para provas de adestramento, salto e cross</li>
+        <li>Avaliação dos atletas com veterinários de referência em Minas Gerais</li>
+      </ul>
+      <a class="btn btn-ouro" target="_blank" rel="noopener" href="https://wa.me/553598415608?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20a%20hospedagem%20e%20o%20treinamento%20de%20cavalos%20na%20H%C3%ADpica%20Da%20Veiga.">Quero hospedar meu cavalo</a>
+    </div>
+    <div class="mosaico">
+      <img src="img/baia-castanho.webp" alt="Cavalo castanho na baia" class="m1" loading="lazy">
+      <img src="img/baia-tordilho.webp" alt="Cavalo tordilho na baia" class="m2" loading="lazy">
+      <img src="img/selaria.webp" alt="Selaria da hípica" class="m3" loading="lazy">
+      <img src="img/feno.webp" alt="Feno estocado no galpão" class="m4" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- ===== ESTRUTURA ===== -->
+<section id="estrutura" class="sec">
+  <div class="cab">
+    <span class="selo">Estrutura</span>
+    <h2>Natureza, tradição e<br><em>pista de campeonato.</em></h2>
+  </div>
+  <div class="aerea">
+    <img src="img/aerea.webp" alt="Vista aérea da Hípica Da Veiga" loading="lazy">
+    <div class="fatos">
+      <div><b>4,6 km</b><span>do centro de Três Pontas, na Estrada Fazenda Boa Vista</span></div>
+      <div><b>Coberto</b><span>picadeiro coberto: chova ou faça sol, as atividades continuam</span></div>
+      <div><b>42</b><span>conjuntos de todo o estado no Campeonato Mineiro de Adestramento 2026, sediado aqui</span></div>
+      <div><b>Família</b><span>serviço de bar e lanchonete nos dias de prova, aberto ao público</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EQUIPE ===== -->
+<section class="sec creme2" id="equipe">
+  <div class="equipe">
+    <img src="img/carlos-renato.webp" alt="Carlos Renato Veiga recebendo prêmio" loading="lazy">
+    <div>
+      <span class="selo">Quem ensina</span>
+      <h2>Carlos Renato <em>Veiga</em></h2>
+      <p class="lead">Professor e campeão. Foi através do seu trabalho, incentivo e amor pelo Adestramento que a modalidade ganhou força em Minas Gerais.</p>
+      <p>Sua trajetória já fez três campeões brasileiros de Adestramento, levando o nome da escola, de Três Pontas e de Minas para o cenário nacional. Em 2026 foi campeão mineiro na Média 1 Profissional e na Preliminar Profissional, e eleito entre os Melhores do Ano da FHMG.</p>
+      <blockquote>“Formando cavalos e cavaleiros, me mantendo em forma física e técnica para quem sabe, quando a oportunidade aparecer, estarmos lá.”</blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONQUISTAS ===== -->
+<section id="conquistas" class="sec escura">
+  <div class="cab">
+    <span class="selo">Temporada 2026</span>
+    <h2>Melhores do Ano FHMG:<br><em>a Da Veiga brilhou.</em></h2>
+  </div>
+  <div class="podio" id="podio"></div>
+  <div class="destaques">
+    <figure><img src="img/adestramento2.webp" alt="Ana Carolina e Ícaro da Sasa no Campeonato Brasileiro" loading="lazy">
+      <figcaption><b>Vice-campeã brasileira</b> de Paradestramento: Ana Carolina com o lusitano Ícaro da Sasa, em Brasília, no CPEDI 3*.</figcaption></figure>
+    <figure><img src="img/helena-ferrari.webp" alt="Helena Ferrari premiada" loading="lazy">
+      <figcaption><b>Campeã mineira</b> na Preliminar Mirim: Helena Magalhães Ferrari.</figcaption></figure>
+    <figure><img src="img/fantasia.webp" alt="Hipismo à Fantasia" loading="lazy">
+      <figcaption><b>Hipismo à Fantasia:</b> as inscrições viraram doações de leite para a Casa do Caminho.</figcaption></figure>
+  </div>
+</section>
+
+<!-- ===== CONTATO ===== -->
+<section id="contato" class="sec final">
+  <img src="img/logo-vinho.png" alt="Hípica Da Veiga" class="final-logo">
+  <h2>Sua primeira vez<br><em>está te esperando.</em></h2>
+  <p>Agende sua aula experimental: conheça a estrutura, os cavalos e a nossa metodologia.</p>
+  <div class="final-btns">
+    <a class="btn btn-vinho" target="_blank" rel="noopener" href="https://wa.me/553598415608?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20aula%20experimental%20na%20H%C3%ADpica%20Da%20Veiga.">Agendar aula experimental</a>
+    <a class="btn btn-linha" target="_blank" rel="noopener" href="https://www.instagram.com/hipicadaveiga/">@hipicadaveiga</a>
+    <a class="btn btn-linha" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=H%C3%ADpica%20Da%20Veiga%20Tr%C3%AAs%20Pontas%20MG">Como chegar</a>
+  </div>
+  <small>Estrada Fazenda Boa Vista · Três Pontas - MG</small>
+</section>
+
+<a class="whats" target="_blank" rel="noopener" aria-label="WhatsApp" href="https://wa.me/553598415608?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20H%C3%ADpica%20Da%20Veiga."><svg viewBox="0 0 32 32"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7a10.7 10.7 0 0 1-5.5-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5 1-1.8.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.9.8a3.3 3.3 0 0 0 2.1-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.7-.4z"/></svg></a>
+
+<script src="js/site.js"></script>
+</body>
+</html>
