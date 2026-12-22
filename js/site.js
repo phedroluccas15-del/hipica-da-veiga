@@ -9,19 +9,28 @@ const intro = document.getElementById('intro');
 const vIntro = document.getElementById('vIntro');
 document.body.classList.add('na-intro');
 const fimIntro = () => { intro.classList.add('fim'); setTimeout(() => document.body.classList.remove('na-intro'), 900); };
-vIntro.src = 'video/intro.mp4';
+vIntro.muted = true; vIntro.defaultMuted = true;
 intro.classList.add('logo');
+let tocou = false;
+vIntro.addEventListener('playing', () => { tocou = true; });
+// mostra o título um pouco antes do cavalo parar
+vIntro.addEventListener('timeupdate', () => { if (vIntro.duration && vIntro.currentTime > vIntro.duration - 1.5) fimIntro(); });
 setTimeout(() => {
+  // sempre deixa o vídeo (ou a foto do cavalo) visível, mesmo se o celular bloquear o vídeo automático
   intro.classList.add('rodando');
-  vIntro.play().then(() => {
-    // mostra o título um pouco antes do cavalo parar
-    vIntro.addEventListener('timeupdate', () => { if (vIntro.duration && vIntro.currentTime > vIntro.duration - 1.5) fimIntro(); });
-  }).catch(fimIntro); // sem autoplay (modo economia): mostra a foto final com o título
+  vIntro.play().catch(fimIntro); // bloqueado (modo economia, navegador do app): foto do cavalo + título
+  // internet lenta / vídeo travado: não deixa a pessoa esperando
+  setTimeout(() => { if (!tocou || vIntro.currentTime < 0.3) fimIntro(); }, 4500);
 }, 1300);
+// se o vídeo foi bloqueado, o primeiro toque na tela já faz o cavalo correr
+const toque = () => { if (!tocou && vIntro.paused) { vIntro.currentTime = 0; vIntro.play().catch(() => {}); } };
+addEventListener('touchstart', toque, { once: true, passive: true });
+addEventListener('click', toque, { once: true });
 vIntro.addEventListener('ended', fimIntro);
 vIntro.addEventListener('error', fimIntro);
 setTimeout(fimIntro, 11000);
 document.getElementById('pular').addEventListener('click', () => {
+  tocou = true;
   if (vIntro.duration) vIntro.currentTime = vIntro.duration - 0.05;
   intro.classList.add('rodando'); fimIntro();
 });
@@ -40,6 +49,8 @@ const tocaVid = new IntersectionObserver(es => es.forEach(e => {
   if (e.isIntersecting) v.play().catch(() => {}); else v.pause();
 }), { threshold: 0.35 });
 cenas.forEach(c => { carregaVid.observe(c); tocaVid.observe(c); });
+// celular em modo economia bloqueia o automático: qualquer toque destrava o vídeo que está na tela
+addEventListener('touchstart', () => cenas.forEach(c => { if (c.classList.contains('vis')) { const v = c.querySelector('video'); if (v.paused && v.src) v.play().catch(() => {}); } }), { passive: true });
 // intro também pausa quando sai da tela
 new IntersectionObserver(e => { if (!e[0].isIntersecting) vIntro.pause(); }, { threshold: 0 }).observe(intro);
 
