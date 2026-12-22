@@ -8,11 +8,11 @@ const suave = (a, b, x) => { const t = clamp((x - a) / (b - a)); return t * t * 
 const intro = document.getElementById('intro');
 const vIntro = document.getElementById('vIntro');
 document.body.classList.add('na-intro');
-const fimIntro = () => { intro.classList.add('fim'); setTimeout(() => document.body.classList.remove('na-intro'), 900); };
+let tocou = false;
+const fimIntro = () => { if (!tocou) intro.classList.add('sem-video'); intro.classList.add('fim'); setTimeout(() => document.body.classList.remove('na-intro'), 900); };
 vIntro.muted = true; vIntro.defaultMuted = true;
 intro.classList.add('logo');
-let tocou = false;
-vIntro.addEventListener('playing', () => { tocou = true; });
+vIntro.addEventListener('playing', () => { tocou = true; intro.classList.remove('sem-video'); });
 // mostra o título um pouco antes do cavalo parar
 vIntro.addEventListener('timeupdate', () => { if (vIntro.duration && vIntro.currentTime > vIntro.duration - 1.5) fimIntro(); });
 setTimeout(() => {
